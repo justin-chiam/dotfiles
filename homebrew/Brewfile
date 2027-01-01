@@ -3,6 +3,7 @@ tap "charmbracelet/tap"
 tap "domt4/autoupdate", trusted: { commands: ["autoupdate"] }
 tap "frankea/whisky"
 tap "gromgit/fuse"
+tap "stuible/tap", trusted: true
 tap "xxxbrian/tap"
 tap "xykong/tap"
 # Run your GitHub Actions locally
@@ -181,6 +182,8 @@ brew "charmbracelet/tap/freeze", trusted: true
 brew "gromgit/fuse/sshfs-mac", trusted: true
 # Utility tool for UNSW CSE students to run course commands locally
 brew "xxxbrian/tap/cserun", trusted: true
+# Password manager that keeps all passwords secure behind one password
+cask "1password"
 # View, print, and comment on PDF documents
 cask "adobe-acrobat-reader"
 # Application launcher and productivity software
@@ -217,6 +220,8 @@ cask "citrix-workspace"
 cask "claude"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
+# Hides the macOS Protection Override Live Activity and menu bar icon
+cask "stuible/tap/disbar", trusted: true
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
 # Matrix collaboration client
@@ -225,6 +230,10 @@ cask "element"
 cask "emacs-app"
 # Collaborative team software
 cask "figma"
+# Web browser
+cask "firefox"
+# Web browser
+cask "firefox@developer-edition"
 # Markdown previews in Finder QuickLook with diagrams and math
 cask "xykong/tap/flux-markdown", trusted: true
 # Monospaced coding typeface with ligatures for programming operators
@@ -267,6 +276,10 @@ cask "librewolf"
 cask "linearmouse"
 # Discover, download, and run local LLMs
 cask "lm-studio"
+# Open-source cross-platform alternative to AirDrop
+cask "localsend"
+# Open-source firewall to block unknown outgoing connections
+cask "lulu"
 # Clipboard manager
 cask "maccy"
 # File system integration
@@ -289,6 +302,8 @@ cask "neovide-app"
 cask "ngrok"
 # Open-source software for live streaming and screen recording
 cask "obs"
+# Knowledge base that works on top of a local folder of plain text Markdown files
+cask "obsidian"
 # System and utility switches
 cask "only-switch"
 # AI coding agent desktop client
@@ -317,6 +332,8 @@ cask "skim"
 cask "slack"
 # PDF presentation tool
 cask "slidepilot"
+# Music streaming service
+cask "spotify"
 # System monitor for the menu bar
 cask "stats"
 # Kart racing game
@@ -325,6 +342,8 @@ cask "supertuxkart"
 cask "surfshark"
 # Enable Windows-like program quitting when all windows are closed
 cask "swift-quit"
+# Mesh VPN based on WireGuard
+cask "tailscale-app"
 # Teleprompter that highlights scripts in real time as you speak
 cask "textream"
 # Customizable email client
@@ -333,6 +352,8 @@ cask "thunderbird"
 cask "tuta-mail"
 # AI voice dictation that turns speech into polished text
 cask "typeless"
+# Virtual machines UI using QEMU
+cask "utm"
 # Command-line interface for Vercel
 cask "vercel"
 # Multimedia player
